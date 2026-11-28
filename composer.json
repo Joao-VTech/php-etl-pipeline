@@ -1,0 +1,9 @@
+{
+  "name": "joao-vtech/php-etl-pipeline",
+  "description": "Streaming ETL pipeline in PHP 8.3: CSV extraction, cleaning, validation with rejection reasons, deduplication and aggregation.",
+  "type": "project",
+  "license": "MIT",
+  "require": { "php": ">=8.3", "ext-mbstring": "*" },
+  "autoload": { "psr-4": { "Etl\\": "src/" } },
+  "scripts": { "test": "php tests/run.php", "generate": "php bin/generate-data.php", "etl": "php bin/run.php" }
+}
